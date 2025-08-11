@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/css/style.css">
+    <title>Vite App</title>
+  </head>
+  <body>
+       <!-- This is the beginning of the page, there is a menu to navigate the page. -->
+    <header class="w-full h-35 flex justify-between overflow-hidden bg-blue-600 p-3">
+      <article>
+        <div class="flex gap-5">
+          <img class="w-30 rounded-md" src="./public/img/Santiago_Photo.jpeg" alt="">
+         <nav class="ml-0">
+          <h1 class="text-5xl font-bold text-white ml-5 mt-2 flex gap-3 align-middle">SACD <span class=" text-lg font-semibold text-blue-950 my-auto">Junior developer</span></h1>
+            <menu class="flex  gap-3 mt-10 ml-4 mb-1">
+               <li><a class="text-white font-bold hover:text-blue-950 transition-colors duration-300 hover:bg-white px-2 py-1 rounded-t-xs" href="#about-me">About-me</a></li>
+               <li><a class="text-white font-bold hover:text-blue-950 transition-colors duration-300 hover:bg-white px-2 py-1 rounded-t-xs" href="#project">Projects</a></li>
+               <li><a class="text-white font-bold hover:text-blue-950 transition-colors duration-300 hover:bg-white px-2 py-1 rounded-t-xs" href="#Contact">Contact</a></li>
+            </menu>
+        </nav>
+        </div>   
+      </article>
+      <article>
+        <img class="w-80 h-80 transform -translate-y-19 rotate-12" src="./public/img/file.png" alt="Logo codigo">
+      </article>
+    </header>
+    <!-- This is the main part of the page, Here i have the most important information -->
+    <main>
+        <!-- This section has a summary about me, my interest, my soft skills and my technical skills -->
+        <section class="w-full flex gap-2 justify-around mt-3 py-4 bg-gray-100 relative">
+            <div class="w-100 text-justify py-4 px-10 border-2 border-blue-950 rounded-xs bg-gray-100 z-20 ">
+                <h2 class="text-blue-950 font-bold">About me</h2>
+                <p class="font-semibold">Hello, i am Santiago Andrés Comas Durán</p>
+                <p>I love programing, i enjoy creating user interfaz and coding app webs, i consider me a lider in progress
+                    i am constantly learning to develop and improve my skills.
+                </p>
+                <p>I am <strong class="text-blue-950">A2 level</strong> in english, i am learning <strong class="text-blue-950">python and web development.</strong></p>
+              </div>
+              <div class="w-[25rem] h-55 border-2 absolute top-9 left-1/6 bg-gray-200 z-10">
+              </div>
+            <!-- Here I used Figure because it is good practice to do so. -->
+            <figure class="self-center">
+                <img class="w-40 rounded-xs shadow-lg shadow-gray-500" src="./public/img/Santiago_Photo.jpeg" alt="">
+            </figure> 
+        </section>
+
+        <!-- Here i have my technical skills -->
+         <section class="">
+            <div class="box-skills">
+                <h2 class="skills-title">Skills</h2>
+                <ul class="skill-menu">
+                    <li><img src="svg/html.svg" alt="Html5"  class="icon-skill"></li>
+                    <li><img src="svg/css.svg" alt="Css"  class="icon-skill"></li>
+                    <li><img src="svg/javascript.svg" alt="Javascript"  class="icon-skill"></li>
+                    <li><img src="svg/python.svg" alt="Python"  class="icon-skill"></li>
+                    <li><img src="svg/git.svg" alt="Git" class="icon-skill"></li>
+                </ul>
+            </div>
+            <div class="box_skills_2">
+                <img src="svg/vscode.svg" alt="VScode" class="icon-skill">
+            </div>
+        </section>
+        <!-- Within the My Projects section, I place the most important and recent ones. -->
+        <section class="project-section" id="project">
+                <h2>Projects</h2>
+                <!-- I place the artice target here following the rules, this is a general information, therefore, this is reusable. -->
+                <div class="project-box">
+                    <article class="box-project">
+                        <div class="box-text">
+                            <h3>Project 1: CT proyectos</h3>
+                            <p>This is an Civil engineer's portafolio website. i create it thinking in help my dad, He is a Civil engineer.
+                                This project is  a recopilation of services that my dad offer.
+                            </p>
+                        </div>  
+                        <a href="https://santiagocomas07.github.io/CT_proyectos_Civil/" class="link_project">More info...</a>           
+                    </article>
+                    <article class="box-project">
+                        <div class="box-text">
+                            <h3>Project 2: DIMDOM website</h3>
+                            <p>This is an delicious proposal, this website is a project that i created to my friend valentina,
+                                She is an entrepreneur, i wanted to help her with a website for her brownies, however, This project isn't finish. 
+                            </p>
+                         </div> 
+                         <a href="https://santiagocomas07.github.io/DIMDOM/" class="link_project">More info...</a>
+                    </article>
+                    <article class="box-project">
+                        <div class="box-text">
+                            <h3>Project 3: Inventary system</h3>
+                            <p> This is a project Python-Based, it is function is manage the inventory of a product store
+                            </p> 
+                        </div> 
+                        <a href="https://github.com/SantiagoComas07/Inventory_system.git" class="link_project">More info...</a>
+                       </article>
+                </div>
+
+        </section>
+        <!-- This section has an information about my projects in an organized way -->
+        <section class="projects-main" id="projects">
+            <div class=" cell cell-title">
+                <p>Project Name</p>
+            </div>
+            <div class=" cell cell-title">
+                <p>Program type</p>
+            </div>
+            <div class=" cell cell-title">
+                <p>Technologies Used</p>
+            </div>
+            <div class=" cell cell-title">
+                <p>Link to website</p>
+            </div>
+            <div class=" cell cell-title">
+                <p>Visit it in GitHub</p>
+            </div>
+            <div class="cell">
+                <p>CT proyectos</p>
+            </div>
+            <div class="cell">
+                <p>portafolio Website</p>
+            </div>
+            <div class="cell">
+                <p>Html, Css, Javascript, Git</p>
+            </div>
+            <div class="cell">
+                <p><a href="https://santiagocomas07.github.io/CT_proyectos_Civil/" target="_blank"><strong>More information...</strong></a></p>
+            </div>
+            <div class="cell">
+                <p><a href="https://github.com/SantiagoComas07/CT_proyectos_Civil.git" target="_blank" class="icon"><img src="svg/github_light.svg" alt="Github" width="30px"></a></p>
+            </div>
+            <div class="cell">
+                <p>DIMDOM</p>
+            </div>
+            <div class="cell">
+                <p>Online store</p>
+            </div>
+            <div class="cell">
+                <p>Html, Css, Javascript, Git</p>
+            </div>
+            <div class="cell">
+                <p><a href="https://santiagocomas07.github.io/DIMDOM/" target="_blank"><strong>More information...</strong></a></p>
+            </div>
+            <div class="cell">
+                <p><a href="https://github.com/SantiagoComas07/DIMDOM.git" target="_blank" class="icon"><img src="svg/github_light.svg" alt="Github" width="30px"></a></p>
+            </div>
+            <div class="cell">
+                <p>Inventory system</p>
+            </div>
+            <div class="cell">
+                <p>software</p>
+            </div>
+            <div class="cell">
+                <p>Python, Git</p>
+            </div>
+            <div class="cell cell-exception">
+                <p>N/A</p>
+            </div>
+            <div class="cell">
+                <p><a href="https://github.com/SantiagoComas07/Inventory_system.git" target="_blank" class="icon"><img src="svg/github_light.svg" alt="Github" width="30px"></a></p>
+            </div>
+        </section>
+        <!-- In the Contact section I have a form to collect information -->
+        <section class="contact" id="Contact">
+            <h2>Contact </h2>
+            <div class="number-box">
+                <p>numero: 3025777050</p>
+            </div>
+        </section>
+    </main>
+    <!-- This is the footer, is the end to the page -->
+    <footer class="foot-box">
+        <h4>Redes sociales</h4>
+        <ul class="network-list">
+            <li><a href="https://github.com/SantiagoComas07" target="_blank"><img src="svg/github_light.svg" alt="Github"  width="40px"></a></li>
+            <li><a href="https://www.linkedin.com/feed/" target="_blank"><img src="svg/linkedin.svg" alt="Linkendin" width="40px"></a></li>
+            <li><a href="https://www.instagram.com/santiagocomasduran07?igsh=MXhtZGVxazFhdXh1NA==" target="_blank"><img src="svg/instagram.svg" alt="Instagram" width="40px"></a></li>
+        </ul>
+        <div class="last-text">
+            <p> &copy;  Coder Santiago Andrés Comas Durán 2025</p>
+        </div>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
